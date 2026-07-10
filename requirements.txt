@@ -1,0 +1,21 @@
+langchain-core
+langgraph
+langchain-openai
+langchain-ollama
+python-dotenv
+transformers>=4.48.0,<4.52
+accelerate
+bitsandbytes
+sentencepiece
+
+# Additional deps required by medical_assistant/tools/* and run.py
+torch
+torchvision
+torchxrayvision
+pandas
+numpy
+scikit-image
+pillow
+pydantic
+matplotlib
+pyyaml

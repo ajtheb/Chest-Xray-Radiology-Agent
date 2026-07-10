@@ -1,0 +1,14 @@
+[
+    {
+        "query_id": "11583_8353800840529",
+        "query": "Based on the chest X-ray findings, what is the most likely diagnosis for the patient's condition, considering her history of IV drug abuse and the presence of bilateral widespread nodular infiltrates with cavitation? \nA) Metastatic lung disease\nB) Pneumonia with abscess formation\nC) Septic pulmonary embolism due to tricuspid valve endocarditis\nD) Wegener's granulomatosis\nE) Thromboembolic disease\nF) Foreign body embolism",
+        "tool_call_id": "9cd82325-d849-4e4a-9fe0-c05e78ce5d51",
+        "name": "chest_xray_classification",
+        "args": {
+            "image_path": "data/ChexMM/figures/11583/figure_1.jpg",
+            "threshold": null
+        },
+        "content": "Tool execution error: 1 validation error for ClassificationInput\nthreshold\n  Input should be a valid number [type=float_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/float_type",
+        "timestamp": "2026-06-14T15:58:39.307310"
+    }
+]

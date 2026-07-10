@@ -1,0 +1,54 @@
+{
+  "overall": {
+    "correct": 1,
+    "total": 5,
+    "skipped": 0,
+    "accuracy": 20.0
+  },
+  "per_category": {
+    "Detection": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "Classification": {
+      "correct": 1,
+      "total": 3,
+      "accuracy": 33.3
+    },
+    "Localization": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "Comparison": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "Relationship": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "Diagnosis": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 50.0
+    },
+    "Characterization": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 50.0
+    }
+  },
+  "experiment": "ollama_llama3.2-3b_20260614_155321",
+  "model": {
+    "type": "ollama",
+    "name": "llama3.2:3b",
+    "display_name": "ollama:llama3.2:3b",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "base_url": null
+  }
+}

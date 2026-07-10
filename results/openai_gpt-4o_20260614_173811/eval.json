@@ -1,0 +1,54 @@
+{
+  "overall": {
+    "correct": 2,
+    "total": 2,
+    "skipped": 0,
+    "accuracy": 100.0
+  },
+  "per_category": {
+    "Detection": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "Classification": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 100.0
+    },
+    "Localization": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 100.0
+    },
+    "Comparison": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 100.0
+    },
+    "Relationship": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 100.0
+    },
+    "Diagnosis": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 100.0
+    },
+    "Characterization": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 100.0
+    }
+  },
+  "experiment": "openai_gpt-4o_20260614_173811",
+  "model": {
+    "type": "openai",
+    "name": "gpt-4o",
+    "display_name": "openai:gpt-4o",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "base_url": "https://api.openai.com/v1"
+  }
+}

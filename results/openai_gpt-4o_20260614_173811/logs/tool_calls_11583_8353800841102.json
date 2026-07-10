@@ -1,0 +1,15 @@
+[
+    {
+        "query_id": "11583_8353800841102",
+        "query": "A 34-year-old female patient with a history of IV drug abuse presents with fever and worsening dyspnea. Her admission chest radiograph shows multiple bilateral nodular infiltrates with variable size and occasional cavitation. Based on the chest X-ray findings alone, which of the following is the most likely diagnosis?\nA) Bacterial pneumonia\nB) Pulmonary metastases\nC) Septic pulmonary embolism due to tricuspid valve endocarditis\nD) Wegener\u2019s granulomatosis\nE) Thromboembolic disease\nF) Foreign body embolism",
+        "tool_call_id": "call_ojPPGycGzq06dgwboL1PdHs1",
+        "name": "vqa_medgemma_assistant",
+        "args": {
+            "image_path": "data/ChexMM/figures/11583/figure_1.jpg",
+            "question": "What are the findings on the chest X-ray?",
+            "mode": "free"
+        },
+        "content": "{'image_path': 'data/ChexMM/figures/11583/figure_1.jpg', 'question': 'What are the findings on the chest X-ray?', 'mode': 'free', 'raw_response': 'The chest X-ray shows diffuse, bilateral pulmonary infiltrates, appearing as hazy opacities throughout both lung fields. The heart size appears normal, and there is no obvious pleural effusion or pneumothorax.', 'status': 'output', 'answer': 'The chest X-ray shows diffuse, bilateral pulmonary infiltrates, appearing as hazy opacities throughout both lung fields. The heart size appears normal, and there is no obvious pleural effusion or pneumothorax.'}",
+        "timestamp": "2026-06-14T17:39:55.508354"
+    }
+]

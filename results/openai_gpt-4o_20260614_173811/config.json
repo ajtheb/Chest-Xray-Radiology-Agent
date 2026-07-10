@@ -1,0 +1,27 @@
+{
+  "experiment": "openai_gpt-4o_20260614_173811",
+  "timestamp_start": "2026-06-14T17:38:11.252422",
+  "model": {
+    "type": "openai",
+    "name": "gpt-4o",
+    "display_name": "openai:gpt-4o",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "base_url": "https://api.openai.com/v1"
+  },
+  "dataset": {
+    "data_dir": "data/ChexMM",
+    "metadata_path": "data/ChexMM/metadata.jsonl",
+    "max_questions": 2,
+    "num_loaded": 2
+  },
+  "agent": {
+    "max_iterations": 10,
+    "tools": [
+      "vqa_medgemma_assistant",
+      "chest_xray_classification"
+    ],
+    "prompt_file": "medical_assistant/prompts/system_prompts.txt",
+    "system_prompt_key": "MEDICAL_ASSISTANT"
+  }
+}

@@ -1,0 +1,22 @@
+[
+    {
+        "query_id": "13388_8353800651470",
+        "query": "A 45-year-old male patient with a remote history of pulmonary tuberculosis presents with symptoms suggestive of reactivation. Based on the posteroanterior chest X-ray findings, which of the following conditions is most likely indicated by the presence of airspace consolidation in the right upper lobe, and which feature would best support this diagnosis over other possibilities?\n\nA) Aspergilloma; presence of a crescent sign within a cavity.\nB) Mycotic aneurysm; presence of a well-defined mass with surrounding ground-glass opacity.\nC) Reactivation tuberculosis; presence of nodular opacities with tree-in-bud appearance.\nD) Intracavitary hematoma; presence of a homogenous opacity with sharp margins.\nE) Bronchiectasis; presence of tram-track opacities and cystic structures.\nF) Empyema; presence of a loculated pleural effusion with air-fluid levels.",
+        "tool_call_id": "16362388-42b0-4c95-be35-58e2a1558cda",
+        "name": "vqa_medgemma_assistant",
+        "args": {
+            "image_path": [
+                "data/ChexMM/figures/13388/figure_1a.jpg",
+                "data/ChexMM/figures/13388/figure_1b.jpg",
+                "data/ChexMM/figures/13388/figure_1c.jpg",
+                "data/ChexMM/figures/13388/figure_1d.jpg",
+                "data/ChexMM/figures/13388/figure_1e.jpg",
+                "data/ChexMM/figures/13388/figure_1f.jpg"
+            ],
+            "mode": "multiple_choice",
+            "question": "A 45-year-old male patient with a remote history of pulmonary tuberculosis presents with symptoms suggestive of reactivation. Based on the posteroanterior chest X-ray findings, which of the following conditions is most likely indicated by the presence of airspace consolidation in the right upper lobe, and which feature would best support this diagnosis over other possibilities?"
+        },
+        "content": "{'image_path': ['data/ChexMM/figures/13388/figure_1a.jpg', 'data/ChexMM/figures/13388/figure_1b.jpg', 'data/ChexMM/figures/13388/figure_1c.jpg', 'data/ChexMM/figures/13388/figure_1d.jpg', 'data/ChexMM/figures/13388/figure_1e.jpg', 'data/ChexMM/figures/13388/figure_1f.jpg'], 'question': 'A 45-year-old male patient with a remote history of pulmonary tuberculosis presents with symptoms suggestive of reactivation. Based on the posteroanterior chest X-ray findings, which of the following conditions is most likely indicated by the presence of airspace consolidation in the right upper lobe, and which feature would best support this diagnosis over other possibilities?', 'mode': 'multiple_choice', 'raw_response': '\u0935\u094d\u0939\u093e\u091f\u094d\u0938', 'status': 'output', 'answer': None}",
+        "timestamp": "2026-06-14T16:04:51.573354"
+    }
+]

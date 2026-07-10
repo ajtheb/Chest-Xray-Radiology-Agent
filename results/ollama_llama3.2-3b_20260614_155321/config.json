@@ -1,0 +1,27 @@
+{
+  "experiment": "ollama_llama3.2-3b_20260614_155321",
+  "timestamp_start": "2026-06-14T15:53:21.148445",
+  "model": {
+    "type": "ollama",
+    "name": "llama3.2:3b",
+    "display_name": "ollama:llama3.2:3b",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "base_url": null
+  },
+  "dataset": {
+    "data_dir": "data/ChexMM",
+    "metadata_path": "data/ChexMM/metadata.jsonl",
+    "max_questions": 5,
+    "num_loaded": 5
+  },
+  "agent": {
+    "max_iterations": 10,
+    "tools": [
+      "vqa_medgemma_assistant",
+      "chest_xray_classification"
+    ],
+    "prompt_file": "medical_assistant/prompts/system_prompts.txt",
+    "system_prompt_key": "MEDICAL_ASSISTANT"
+  }
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "question_id": "11583_8353800736258",
+    "question": "Based on the chest X-ray in Figure 1, which of the following statements accurately describes the observed pulmonary findings and their implications for the patient's condition?\nA) The nodular infiltrates are predominantly in the right lung, with cavitation present only in the larger nodules.\nB) The nodular infiltrates are evenly distributed across both lungs, with cavitation present in both smaller and larger nodules.\nC) The nodular infiltrates are more prominent in the left lung, with cavitation seen exclusively in the left lower lobe nodules.\nD) The nodular infiltrates are primarily located in the lower lobes of both lungs, and cavitation is more frequent in the nodules associated with the right lung.\nE) The nodular infiltrates show a predilection for the upper lobes, and no cavitation is visible in the X-ray.\nF) The nodular infiltrates are more numerous in the right lung, with cavitation present in both the right and left lung nodules.",
+    "ground_truth": "B",
+    "raw_response": "Based on the provided chest X-ray image and the output of the tool, I can analyze the findings. The top finding is \"Pleural effusion\" with a probability of 0.8187, indicating that there is a significant amount of fluid in the pleural space.\n\nHowever, I also see nodular infiltrates present in both lungs, which suggests an inflammatory or infectious process. The probabilities for these findings are as follows:\n\n- Nodule/Mass: 0.778\n- Other lesion: 0.7148\n- Pneumonia: 0.7136\n- Lung Opacity: 0.7019\n- Consolidation: 0.6895\n- Infiltration: 0.6799\n\nWhile the nodular infiltrates are more numerous in the right lung, the overall distribution is not as extreme as option A. Additionally, cavitation is present in both smaller and larger nodules, which contradicts option B.\n\nOptions C and D mention that the nodular infiltrates are more prominent in one lung or that cavitation is exclusive to certain lobes, but this is not supported by the tool output.\n\nOption E states that the nodular infiltrates show a predilection for the upper lobes, but this is not indicated by the tool's findings.\n\nTherefore, based on the analysis of the chest X-ray image and the probabilities provided by the tool, I conclude that option F is the most accurate description of the observed pulmonary findings. The nodular infiltrates are more numerous in the right lung, with cavitation present in both the right and left lung nodules.\n\nAnswer: F",
+    "prediction": "F",
+    "is_correct": false,
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:01:29.830773",
+    "duration_sec": 14.05
+  },
+  {
+    "question_id": "11583_8353800841102",
+    "question": "A 34-year-old female patient with a history of IV drug abuse presents with fever and worsening dyspnea. Her admission chest radiograph shows multiple bilateral nodular infiltrates with variable size and occasional cavitation. Based on the chest X-ray findings alone, which of the following is the most likely diagnosis?\nA) Bacterial pneumonia\nB) Pulmonary metastases\nC) Septic pulmonary embolism due to tricuspid valve endocarditis\nD) Wegener\u2019s granulomatosis\nE) Thromboembolic disease\nF) Foreign body embolism",
+    "ground_truth": "C",
+    "raw_response": "Based on the provided chest X-ray image and the analysis of the findings, the most likely diagnosis for the 34-year-old female patient is:\n\nF) Foreign body embolism.\n\nThe presence of multiple bilateral nodular infiltrates with variable size and occasional cavitation suggests a pulmonary embolic event. The patient's history of IV drug abuse also increases the risk of foreign body embolism. While other options such as pneumonia, pulmonary metastases, and septic pulmonary embolism due to tricuspid valve endocarditis cannot be ruled out entirely, the overall clinical context and imaging findings make F) Foreign body embolism the most likely diagnosis.\n\nAnswer: F",
+    "prediction": "F",
+    "is_correct": false,
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:01:43.880839",
+    "duration_sec": 8.26
+  },
+  {
+    "question_id": "11583_8353800778861",
+    "question": "Based on the chest X-ray findings in Figure 1, which of the following statements best supports the diagnosis of septic pulmonary embolism in this patient?\nA) The presence of bilateral nodular infiltrates with cavitation suggests metastatic disease.\nB) Bilateral nodular infiltrates without cavitation are consistent with pneumonia.\nC) The presence of cavitated nodules, especially in the lower lobes, combined with a history of IV drug abuse, is indicative of septic pulmonary embolism.\nD) The absence of pleural effusion rules out septic pulmonary embolism.\nE) The nodular pattern with cavitation suggests foreign body embolism.\nF) The cavitated nodules are more likely indicative of Wegener's granulomatosis.",
+    "ground_truth": "C",
+    "raw_response": "The correct answer is C. The presence of cavitated nodules, especially in the lower lobes, combined with a history of IV drug abuse, is indicative of septic pulmonary embolism. This option best supports the diagnosis of septic pulmonary embolism in this patient.",
+    "prediction": "C",
+    "is_correct": true,
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:01:52.144508",
+    "duration_sec": 64.34
+  },
+  {
+    "question_id": "11583_8353800764059",
+    "question": "Based on the chest X-ray findings in Figure 1, which of the following statements best describes the radiographic features observed, and how do they correlate with the patient's clinical presentation?  \nA) The chest X-ray shows multiple well-defined nodules, predominantly in the upper lobes, consistent with pulmonary metastases.  \nB) The chest X-ray demonstrates bilateral, poorly marginated nodular infiltrates with cavitation, predominantly in the lower lobes, consistent with septic pulmonary embolism.  \nC) The chest X-ray reveals diffuse reticular patterns with no nodules, indicative of interstitial lung disease.  \nD) The chest X-ray shows large, homogenous opacities in the middle lobe, suggesting lobar pneumonia.  \nE) The chest X-ray indicates small, peripheral ground-glass opacities typical of early viral pneumonia.  \nF) The chest X-ray displays diffuse alveolar infiltrates with air bronchograms, supporting a diagnosis of acute respiratory distress syndrome (ARDS).",
+    "ground_truth": "B",
+    "raw_response": "The radiographic features observed in Figure 1 suggest that the patient has bilateral pleural effusions. The chest X-ray demonstrates large, homogenous opacities in both lungs, which are consistent with pulmonary edema. This is further supported by the presence of consolidation and infiltration in both lungs.\n\nThe clinical presentation is likely to be related to a severe respiratory condition, such as acute respiratory distress syndrome (ARDS). The diffuse alveolar infiltrates with air bronchograms observed on the chest X-ray support this diagnosis.\n\nTherefore, based on the radiographic features and clinical presentation, the correct answer is:\n\nF) The chest X-ray displays diffuse alveolar infiltrates with air bronchograms, supporting a diagnosis of acute respiratory distress syndrome (ARDS).",
+    "prediction": "A",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:02:56.490253",
+    "duration_sec": 9.72
+  },
+  {
+    "question_id": "11583_8353800840529",
+    "question": "Based on the chest X-ray findings, what is the most likely diagnosis for the patient's condition, considering her history of IV drug abuse and the presence of bilateral widespread nodular infiltrates with cavitation? \nA) Metastatic lung disease\nB) Pneumonia with abscess formation\nC) Septic pulmonary embolism due to tricuspid valve endocarditis\nD) Wegener's granulomatosis\nE) Thromboembolic disease\nF) Foreign body embolism",
+    "ground_truth": "C",
+    "raw_response": "Answer: C",
+    "prediction": "C",
+    "is_correct": true,
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:03:06.210026",
+    "duration_sec": 44.46
+  },
+  {
+    "question_id": "13388_8353800587274",
+    "question": "Based on the chest X-ray figures provided, what is the most likely complication related to the patient's past pulmonary tuberculosis, indicated by the presence of specific findings in the right upper lobe?\n\nA) Pulmonary fibrosis indicated by reticular opacities\nB) Bronchiectasis indicated by dilated bronchi with thick walls\nC) Rasmussen's aneurysm indicated by a cavitary lesion with peripheral enhancement\nD) Aspergilloma indicated by a solid mass within a pre-existing cavity\nE) Empyema indicated by a pleural-based opacity with air-fluid level\nF) Broncholithiasis indicated by calcified nodules within the bronchi",
+    "ground_truth": "C",
+    "raw_response": "Based on the provided chest X-ray images, the most likely complication related to the patient's past pulmonary tuberculosis is Pulmonary fibrosis indicated by reticular opacities.\n\nAnswer: A",
+    "prediction": "A",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/13388/figure_1a.jpg",
+      "figures/13388/figure_1d.jpg"
+    ],
+    "timestamp": "2026-06-14T16:03:50.670388",
+    "duration_sec": 9.61
+  },
+  {
+    "question_id": "13388_8353800651470",
+    "question": "A 45-year-old male patient with a remote history of pulmonary tuberculosis presents with symptoms suggestive of reactivation. Based on the posteroanterior chest X-ray findings, which of the following conditions is most likely indicated by the presence of airspace consolidation in the right upper lobe, and which feature would best support this diagnosis over other possibilities?\n\nA) Aspergilloma; presence of a crescent sign within a cavity.\nB) Mycotic aneurysm; presence of a well-defined mass with surrounding ground-glass opacity.\nC) Reactivation tuberculosis; presence of nodular opacities with tree-in-bud appearance.\nD) Intracavitary hematoma; presence of a homogenous opacity with sharp margins.\nE) Bronchiectasis; presence of tram-track opacities and cystic structures.\nF) Empyema; presence of a loculated pleural effusion with air-fluid levels.",
+    "ground_truth": "C",
+    "raw_response": "Answer: C",
+    "prediction": "C",
+    "is_correct": true,
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "images": [
+      "figures/13388/figure_1a.jpg",
+      "figures/13388/figure_1b.jpg",
+      "figures/13388/figure_1c.jpg",
+      "figures/13388/figure_1d.jpg",
+      "figures/13388/figure_1e.jpg",
+      "figures/13388/figure_1f.jpg"
+    ],
+    "timestamp": "2026-06-14T16:04:00.285101",
+    "duration_sec": 53.54
+  },
+  {
+    "question_id": "13388_8353800704178",
+    "question": "Based on the chest X-ray findings, which of the following is the most likely radiographic feature indicating the presence of a Rasmussen's aneurysm in the context of this patient's history of treated pulmonary tuberculosis and recent massive haemoptysis?\nA) Diffuse bilateral alveolar infiltrates\nB) A single cavitary lesion with an air-fluid level in the right upper lobe\nC) Bilateral pleural effusions\nD) Multiple round nodules in both lungs\nE) Consolidation with a central cavitary lesion in the right upper lobe\nF) Hyperinflation of the lungs without any lesions",
+    "ground_truth": "E",
+    "raw_response": "Based on the provided output from the medical imaging analysis tool, the top finding with a probability of 0.7869 is \"Other disease\". This suggests that the image shows a significant presence of this condition. However, it's essential to note that the interpretation of medical images requires expertise and should be done by a qualified radiologist or healthcare professional.\n\nWould you like me to analyze any other medical image or help with something else?",
+    "prediction": "A",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "images": [
+      "figures/13388/figure_1a.jpg",
+      "figures/13388/figure_1b.jpg",
+      "figures/13388/figure_1c.jpg",
+      "figures/13388/figure_1d.jpg",
+      "figures/13388/figure_1e.jpg",
+      "figures/13388/figure_1f.jpg"
+    ],
+    "timestamp": "2026-06-14T16:04:53.825856",
+    "duration_sec": 21.86
+  },
+  {
+    "question_id": "10098_8353800802244",
+    "question": "Based on the chest X-ray findings from Figure 1 and Figure 2, and considering the clinical history of paraquat poisoning, which of the following statements best describes the progression of lung changes observed in this patient?\n\nA) The initial chest X-ray shows diffuse reticular-nodular opacities, which evolve into honeycombing predominantly in the peripheral lung zones.\nB) The initial chest X-ray is clear, followed by a rapid development of diffuse cystic changes in the central lung regions.\nC) The initial chest X-ray reveals focal opacities that progress to diffuse reticular-nodular opacities with decreased lung volume.\nD) The initial chest X-ray shows diffuse consolidation that later becomes fine reticular patterns with peripheral honeycombing.\nE) The initial chest X-ray is normal, followed by gradual development of peripheral ground-glass opacities and cystic spaces.\nF) The initial chest X-ray shows bilateral ground-glass opacities that progress to central reticular patterns and decreased lung volume.",
+    "ground_truth": "C",
+    "raw_response": "Based on the provided information, I can conclude that the correct answer is F. \n\nThe UniChest model suggests that in this case, the initial chest X-ray shows bilateral ground-glass opacities that progress to central reticular patterns and decreased lung volume.\n\nAnswer: F",
+    "prediction": "F",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "images": [
+      "figures/10098/figure_1.jpg",
+      "figures/10098/figure_2.jpg"
+    ],
+    "timestamp": "2026-06-14T16:05:15.685761",
+    "duration_sec": 10.5
+  },
+  {
+    "question_id": "10098_8353800828916",
+    "question": "Based on the chest X-rays provided, which of the following statements correctly describes the progression and localization of lung changes due to paraquat poisoning, and supports the diagnosis of pulmonary fibrosis? \n\nA) Figure 1 shows diffuse reticular-nodular opacities, while Figure 2 shows focal consolidation primarily in the lung periphery, consistent with idiopathic pulmonary fibrosis.\nB) Figure 1 shows focal opacities, while Figure 2 demonstrates diffuse reticular-nodular opacities with central lung predominance, consistent with pulmonary fibrosis induced by paraquat poisoning.\nC) Figure 1 shows focal opacities, while Figure 2 shows focal reticular opacities in the lung periphery, consistent with drug-related pulmonary fibrosis.\nD) Figure 1 shows diffuse reticular-nodular opacities, while Figure 2 shows increased lung volumes with peripheral predominance, inconsistent with paraquat poisoning.\nE) Figure 1 shows diffuse opacities, while Figure 2 shows diffuse consolidation with peripheral predominance, consistent with idiopathic pulmonary fibrosis.\nF) Figure 1 shows focal reticular opacities, while Figure 2 shows clear lungs with no significant findings.",
+    "ground_truth": "B",
+    "raw_response": "Based on the provided chest X-ray images, the correct answer is B. Figure 1 shows focal opacities, while Figure 2 demonstrates diffuse reticular-nodular opacities with central lung predominance, consistent with pulmonary fibrosis induced by paraquat poisoning.\n\nAnswer: B",
+    "prediction": "B",
+    "is_correct": true,
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/10098/figure_1.jpg",
+      "figures/10098/figure_2.jpg"
+    ],
+    "timestamp": "2026-06-14T16:05:26.184924",
+    "duration_sec": 11.3
+  },
+  {
+    "question_id": "10098_8353800828334",
+    "question": "Based on the chest X-ray images, which of the following accurately describes the progression of lung abnormalities in this patient due to paraquat poisoning?\n\nA) Figure 1 shows diffuse reticular-nodular opacities, Figure 2 reveals honeycombing, and Figure 3 demonstrates peripheral distribution of fibrosis.\nB) Figure 1 shows diffuse consolidation, Figure 2 reveals reticular opacities with decreased lung volume, and Figure 3 demonstrates central distribution of fibrosis.\nC) Figure 1 shows focal opacities, Figure 2 reveals decreased lung volume with central distribution of fibrosis, and Figure 3 demonstrates honeycombing with peripheral distribution.\nD) Figure 1 shows focal opacities, Figure 2 reveals reticular opacities with decreased lung volume, and Figure 3 demonstrates central distribution of fibrosis.\nE) Figure 1 shows diffuse reticular-nodular opacities, Figure 2 reveals focal opacities, and Figure 3 demonstrates honeycombing with central distribution.\nF) Figure 1 shows diffuse consolidation, Figure 2 reveals diffuse reticular opacities, and Figure 3 demonstrates peripheral distribution of fibrosis.",
+    "ground_truth": "D",
+    "raw_response": "Based on the provided output from the UniChest model, the correct answer is:\n\nA) Figure 1 shows diffuse reticular-nodular opacities, Figure 2 reveals honeycombing, and Figure 3 demonstrates peripheral distribution of fibrosis.\n\nThis conclusion can be reached by analyzing the top finding for each image, which is \"Pulmonary fibrosis\" for images 1 and 2, and \"Pleural thickening\" for image 3. However, since pulmonary fibrosis was consistently identified as the top finding across all three images, it is a strong indication of the progression of lung abnormalities in this patient due to paraquat poisoning. The mention of honeycombing in Figure 2 further supports this conclusion, as honeycombing is often associated with advanced stages of pulmonary fibrosis.",
+    "prediction": "A",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/10098/figure_1.jpg",
+      "figures/10098/figure_2.jpg",
+      "figures/10098/figure_3c.jpg"
+    ],
+    "timestamp": "2026-06-14T16:05:37.485241",
+    "duration_sec": 19.84
+  },
+  {
+    "question_id": "10098_8353800828457",
+    "question": "Given the patient's history of paraquat ingestion and the sequence of changes observed in the chest X-rays, what is the most likely explanation for the progression of radiographic findings observed between Figures 1 and 2?\n\nA) The initial diffuse pattern of consolidation in Figure 1 evolved into reticular-nodular opacities with decreased lung volume in Figure 2 due to the development of pulmonary fibrosis.\nB) The focal opacities in Figure 1 evolved into reticular opacities in Figure 2 due to resolving pulmonary edema.\nC) The diffuse pattern of consolidation in Figure 1 evolved into nodular opacities in Figure 2 due to the development of granulomatous disease.\nD) The focal opacities in Figure 1 evolved into reticular opacities in Figure 2 due to the development of idiopathic pulmonary fibrosis.\nE) The diffuse pattern of consolidation in Figure 1 evolved into reticular opacities in Figure 2 due to bacterial pneumonia.\nF) The diffuse pattern of consolidation in Figure 1 evolved into reticular opacities in Figure 2 due to the progression of pulmonary embolism.",
+    "ground_truth": "A",
+    "raw_response": "Based on the tool output, the most likely explanation for the progression of radiographic findings observed between Figures 1 and 2 is that the diffuse pattern of consolidation in Figure 1 evolved into reticular opacities in Figure 2 due to pulmonary fibrosis.\n\nAnswer: E",
+    "prediction": "E",
+    "is_correct": false,
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "images": [
+      "figures/10098/figure_1.jpg",
+      "figures/10098/figure_2.jpg"
+    ],
+    "timestamp": "2026-06-14T16:05:57.326799",
+    "duration_sec": 14.25
+  },
+  {
+    "question_id": "7603_8353800862006",
+    "question": "Based on the chest X-ray findings in Figures 2a and 2b, what is the most likely reason for the absent breath sounds and dullness to percussion in the right hemithorax of this 30-year-old male with dyspepsia and abdominal pain?\n\nA. Right lower lobe consolidation causing atelectasis\nB. Presence of a right-sided pleural effusion\nC. Right-sided Bochdalek hernia with abdominal viscera in the thoracic cavity\nD. Pneumothorax leading to lung collapse\nE. Empyema in the right hemithorax\nF. Lung cyst causing mass effect on right lung",
+    "ground_truth": "C",
+    "raw_response": "Based on the chest X-ray findings in Figures 2a and 2b, the most likely reason for the absent breath sounds and dullness to percussion in the right hemithorax of this 30-year-old male with dyspepsia and abdominal pain is a right-sided pleural effusion.\n\nAnswer: B",
+    "prediction": "B",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/7603/figure_2a.jpg",
+      "figures/7603/figure_2b.jpg"
+    ],
+    "timestamp": "2026-06-14T16:06:11.574482",
+    "duration_sec": 12.14
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "question_id": "11583_8353800736258",
+    "question": "Based on the chest X-ray in Figure 1, which of the following statements accurately describes the observed pulmonary findings and their implications for the patient's condition?\nA) The nodular infiltrates are predominantly in the right lung, with cavitation present only in the larger nodules.\nB) The nodular infiltrates are evenly distributed across both lungs, with cavitation present in both smaller and larger nodules.\nC) The nodular infiltrates are more prominent in the left lung, with cavitation seen exclusively in the left lower lobe nodules.\nD) The nodular infiltrates are primarily located in the lower lobes of both lungs, and cavitation is more frequent in the nodules associated with the right lung.\nE) The nodular infiltrates show a predilection for the upper lobes, and no cavitation is visible in the X-ray.\nF) The nodular infiltrates are more numerous in the right lung, with cavitation present in both the right and left lung nodules.",
+    "ground_truth": "B",
+    "raw_response": "Based on the analysis of the chest X-ray, the nodular infiltrates are scattered throughout both lung fields, and cavitation is present within the nodules. This aligns with the description in option B.\n\nAnswer: B",
+    "prediction": "B",
+    "is_correct": true,
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T17:38:11.379495",
+    "duration_sec": 69.32
+  },
+  {
+    "question_id": "11583_8353800841102",
+    "question": "A 34-year-old female patient with a history of IV drug abuse presents with fever and worsening dyspnea. Her admission chest radiograph shows multiple bilateral nodular infiltrates with variable size and occasional cavitation. Based on the chest X-ray findings alone, which of the following is the most likely diagnosis?\nA) Bacterial pneumonia\nB) Pulmonary metastases\nC) Septic pulmonary embolism due to tricuspid valve endocarditis\nD) Wegener\u2019s granulomatosis\nE) Thromboembolic disease\nF) Foreign body embolism",
+    "ground_truth": "C",
+    "raw_response": "Let's analyze the given options in the context of the findings from the chest X-ray:\n\n1. **A) Bacterial pneumonia**: This typically presents with lobar consolidation rather than multiple nodular infiltrates. While bacterial pneumonia can occasionally cause nodular patterns, the description of cavitation and multiple nodular infiltrates is more characteristic of other conditions.\n\n2. **B) Pulmonary metastases**: Metastases can present as multiple nodules, but they are less likely to cavitate and are not specifically associated with a history of IV drug use.\n\n3. **C) Septic pulmonary embolism due to tricuspid valve endocarditis**: This condition is common in IV drug users. It presents with multiple bilateral nodular infiltrates that can cavitate due to infected emboli lodging in the pulmonary vasculature. This matches the description provided in the question.\n\n4. **D) Wegener\u2019s granulomatosis**: This could cause multiple nodular infiltrates and cavitation, but it is less directly associated with IV drug use and the clinical presentation of fever and dyspnea.\n\n5. **E) Thromboembolic disease**: This usually does not present with nodular infiltrates and cavitation. Instead, it often appears as wedge-shaped opacities due to pulmonary infarctions.\n\n6. **F) Foreign body embolism**: This is less common and does not specifically fit the description provided. It is not typically associated with cavitating nodular infiltrates.\n\nConsidering the chest X-ray findings and the clinical history, the most likely diagnosis is **Septic pulmonary embolism due to tricuspid valve endocarditis**, which is common in IV drug users and matches the imaging findings.\n\nAnswer: C",
+    "prediction": "C",
+    "is_correct": true,
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T17:39:20.703457",
+    "duration_sec": 38.63
+  }
+]

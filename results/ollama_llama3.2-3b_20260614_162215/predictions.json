@@ -1,0 +1,117 @@
+[
+  {
+    "question_id": "11583_8353800736258",
+    "question": "Based on the chest X-ray in Figure 1, which of the following statements accurately describes the observed pulmonary findings and their implications for the patient's condition?\nA) The nodular infiltrates are predominantly in the right lung, with cavitation present only in the larger nodules.\nB) The nodular infiltrates are evenly distributed across both lungs, with cavitation present in both smaller and larger nodules.\nC) The nodular infiltrates are more prominent in the left lung, with cavitation seen exclusively in the left lower lobe nodules.\nD) The nodular infiltrates are primarily located in the lower lobes of both lungs, and cavitation is more frequent in the nodules associated with the right lung.\nE) The nodular infiltrates show a predilection for the upper lobes, and no cavitation is visible in the X-ray.\nF) The nodular infiltrates are more numerous in the right lung, with cavitation present in both the right and left lung nodules.",
+    "ground_truth": "B",
+    "raw_response": "Based on the provided output from the chest X-ray classification tool, the most accurate description of the observed pulmonary findings and their implications for the patient's condition is:\n\nThe nodular infiltrates are predominantly located in both lungs, with cavitation present in both smaller and larger nodules.\n\nThis conclusion can be drawn by examining the top findings listed in the output, which include \"Nodule/Mass\" (probability: 0.778), \"Pleural effusion\" (probability: 0.8187), and \"Infiltration\" (probability: 0.6799). The presence of these findings suggests a pulmonary condition with nodular infiltrates, pleural effusion, and possible cavitation.\n\nTherefore, the correct answer is:\n\nF) The nodular infiltrates are more numerous in the right lung, with cavitation present in both the right and left lung nodules.",
+    "prediction": "A",
+    "is_correct": false,
+    "categories": [
+      "localization",
+      "comparison",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:22:15.159183",
+    "duration_sec": 11.12
+  },
+  {
+    "question_id": "11583_8353800841102",
+    "question": "A 34-year-old female patient with a history of IV drug abuse presents with fever and worsening dyspnea. Her admission chest radiograph shows multiple bilateral nodular infiltrates with variable size and occasional cavitation. Based on the chest X-ray findings alone, which of the following is the most likely diagnosis?\nA) Bacterial pneumonia\nB) Pulmonary metastases\nC) Septic pulmonary embolism due to tricuspid valve endocarditis\nD) Wegener\u2019s granulomatosis\nE) Thromboembolic disease\nF) Foreign body embolism",
+    "ground_truth": "C",
+    "raw_response": "The patient's chest X-ray shows multiple bilateral nodular infiltrates with variable size and occasional cavitation. Based on the findings, the most likely diagnosis is F) Foreign body embolism. The presence of multiple bilateral nodular infiltrates and cavitation suggests a foreign body in the lung, which is consistent with a history of IV drug abuse.\n\nAnswer: F",
+    "prediction": "F",
+    "is_correct": false,
+    "categories": [
+      "classification",
+      "characterization",
+      "diagnosis",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:22:26.275238",
+    "duration_sec": 7.07
+  },
+  {
+    "question_id": "11583_8353800778861",
+    "question": "Based on the chest X-ray findings in Figure 1, which of the following statements best supports the diagnosis of septic pulmonary embolism in this patient?\nA) The presence of bilateral nodular infiltrates with cavitation suggests metastatic disease.\nB) Bilateral nodular infiltrates without cavitation are consistent with pneumonia.\nC) The presence of cavitated nodules, especially in the lower lobes, combined with a history of IV drug abuse, is indicative of septic pulmonary embolism.\nD) The absence of pleural effusion rules out septic pulmonary embolism.\nE) The nodular pattern with cavitation suggests foreign body embolism.\nF) The cavitated nodules are more likely indicative of Wegener's granulomatosis.",
+    "ground_truth": "C",
+    "raw_response": "The provided chest X-ray image shows bilateral nodular infiltrates with cavitation. This pattern is more suggestive of septic pulmonary embolism, especially in the context of a history of IV drug abuse (mentioned in option C). The cavitated nodules are indicative of infarction and can be seen in conditions such as septic pulmonary embolism.\n\nAnswer: C",
+    "prediction": "C",
+    "is_correct": true,
+    "categories": [
+      "classification",
+      "comparison",
+      "diagnosis",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:22:33.348393",
+    "duration_sec": 7.36
+  },
+  {
+    "question_id": "11583_8353800764059",
+    "question": "Based on the chest X-ray findings in Figure 1, which of the following statements best describes the radiographic features observed, and how do they correlate with the patient's clinical presentation?  \nA) The chest X-ray shows multiple well-defined nodules, predominantly in the upper lobes, consistent with pulmonary metastases.  \nB) The chest X-ray demonstrates bilateral, poorly marginated nodular infiltrates with cavitation, predominantly in the lower lobes, consistent with septic pulmonary embolism.  \nC) The chest X-ray reveals diffuse reticular patterns with no nodules, indicative of interstitial lung disease.  \nD) The chest X-ray shows large, homogenous opacities in the middle lobe, suggesting lobar pneumonia.  \nE) The chest X-ray indicates small, peripheral ground-glass opacities typical of early viral pneumonia.  \nF) The chest X-ray displays diffuse alveolar infiltrates with air bronchograms, supporting a diagnosis of acute respiratory distress syndrome (ARDS).",
+    "ground_truth": "B",
+    "raw_response": "Based on the chest X-ray findings in Figure 1, the correct answer is:\n\nF) The chest X-ray displays diffuse alveolar infiltrates with air bronchograms, supporting a diagnosis of acute respiratory distress syndrome (ARDS).\n\nMy reasoning is as follows: \n\nThe provided chest X-ray image 'data/ChexMM/figures/11583/figure_1.jpg' indicates the presence of bilateral, widespread lung involvement. The description that best fits this radiographic pattern is diffuse alveolar infiltrates with air bronchograms, which are hallmarks of acute respiratory distress syndrome (ARDS). \n\nOther options, such as pulmonary metastases (A), septic pulmonary embolism (B), interstitial lung disease (C), lobar pneumonia (D), early viral pneumonia (E), and aortic enlargement (A) among others do not fit the extent and pattern of the lung involvement observed in Figure 1.\n\nTherefore, considering the provided image and the descriptions of each option, I conclude that:\n\nAnswer: F",
+    "prediction": "F",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "localization",
+      "characterization",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:22:40.712773",
+    "duration_sec": 11.21
+  },
+  {
+    "question_id": "11583_8353800840529",
+    "question": "Based on the chest X-ray findings, what is the most likely diagnosis for the patient's condition, considering her history of IV drug abuse and the presence of bilateral widespread nodular infiltrates with cavitation? \nA) Metastatic lung disease\nB) Pneumonia with abscess formation\nC) Septic pulmonary embolism due to tricuspid valve endocarditis\nD) Wegener's granulomatosis\nE) Thromboembolic disease\nF) Foreign body embolism",
+    "ground_truth": "C",
+    "raw_response": "Answer: A",
+    "prediction": "A",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/11583/figure_1.jpg"
+    ],
+    "timestamp": "2026-06-14T16:22:51.923719",
+    "duration_sec": 31.99
+  },
+  {
+    "question_id": "13388_8353800587274",
+    "question": "Based on the chest X-ray figures provided, what is the most likely complication related to the patient's past pulmonary tuberculosis, indicated by the presence of specific findings in the right upper lobe?\n\nA) Pulmonary fibrosis indicated by reticular opacities\nB) Bronchiectasis indicated by dilated bronchi with thick walls\nC) Rasmussen's aneurysm indicated by a cavitary lesion with peripheral enhancement\nD) Aspergilloma indicated by a solid mass within a pre-existing cavity\nE) Empyema indicated by a pleural-based opacity with air-fluid level\nF) Broncholithiasis indicated by calcified nodules within the bronchi",
+    "ground_truth": "C",
+    "raw_response": "Based on the provided chest X-ray images, the most likely complication related to the patient's past pulmonary tuberculosis is indicated by the presence of specific findings in the right upper lobe.\n\nThe tool output suggests that the top finding for both images is \"No finding\" with a probability of 0.7228 and 0.7228 respectively. However, another top finding is \"Tuberculosis\" with a probability of 0.7804 for the first image and 0.5713 for the second image.\n\nGiven that tuberculosis is a known complication of pulmonary tuberculosis, it is more likely to be the correct answer. The other options such as pulmona",
+    "prediction": "A",
+    "is_correct": false,
+    "categories": [
+      "detection",
+      "classification",
+      "relationship",
+      "reasoning"
+    ],
+    "images": [
+      "figures/13388/figure_1a.jpg",
+      "figures/13388/figure_1d.jpg"
+    ],
+    "timestamp": "2026-06-14T16:23:23.916854",
+    "duration_sec": 12.03
+  }
+]
