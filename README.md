@@ -7,19 +7,18 @@ agent loop that reasons over chest radiographs by calling specialist vision tool
 MedGemma VQA, UniChest classification, MAIRA-2 phrase grounding, MedRAX-style report
 generation, and PSPNet region segmentation — rather than answering from pixels/text alone.
 
-## How it works
+## Architecture
 
+```mermaid
+flowchart LR
+    A["Question + image"] --> B["Orchestrator LLM"]
+    B -- "needs a tool" --> C["Vision tools\nMedGemma · UniChest · MAIRA-2\n · PSPNet"]
+    C --> B
+    B -- "done" --> D["Answer: X"]
 ```
-run.py
-  └─ Agent (medical_assistant/agent/agent.py)         LangGraph ReAct-style loop:
-       ├─ process_request   → orchestrator LLM turn      process ⇄ execute
-       └─ execute_tools     → dispatches tool calls       until no tool_calls remain
-            ├─ vqa_medgemma_assistant              medical_assistant/tools/vqa_medgemma.py
-            ├─ chest_xray_classification_assistant medical_assistant/tools/classification.py
-            ├─ xray_phrase_grounding_assistant      medical_assistant/tools/grounding.py
-            ├─ chest_xray_report_generation_assistant medical_assistant/tools/report_generation.py
-            └─ chest_xray_region_segmentation_assistant medical_assistant/tools/region_segmentation.py
-```
+
+LangGraph ReAct-style loop: each turn the orchestrator LLM either calls a specialist
+vision tool (result looped back as evidence) or terminates with a final answer.
 
 - **Orchestrator LLM** — configurable backend (`openai`, `ollama`, or `hyperbolic`) that
   reads the question (+ optionally the image pixels), decides which tools to call, and
@@ -34,6 +33,20 @@ run.py
   the image pixels attached directly to the prompt. Text-only backends instead get a
   forced, up-front MedGemma descriptive read of the image injected as evidence, since
   otherwise they cannot see the X-ray at all (`--force-vqa`).
+
+## Results
+
+Overall MCQ accuracy on ChexMM, per run (`results/experiments.csv`):
+
+| Model | Questions | Accuracy |
+|---|---|---|
+| `openai:gpt-4o` | 10 | 60.0% |
+| `ollama:llama3.2:3b` | 10 | 40.0% |
+
+These are small smoke-test runs (`-n`), not full-benchmark evaluations — re-run with a
+higher `-n` for statistically meaningful numbers. Per-category accuracy (`Detection`,
+`Classification`, `Localization`, `Comparison`, `Relationship`, `Diagnosis`,
+`Characterization`) is written to each run's `eval.json`; see [Output layout](#output-layout).
 
 ## Repository layout
 
